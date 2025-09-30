@@ -5,18 +5,24 @@ export const GifsApp = () => {
     <>
       {/* Header */}
       <div className="content-center">
-        <h1>Buscador de Gifs</h1>
-        <p>Descrubre y comparte el gif perfecto</p>
+        <h1 style={{ color: "#F54927" }}>Explora GIFs</h1>
+        <p>Ríe, sorpréndete y comparte en segundos</p>
       </div>
       {/* Search */}
       <div className="search-container">
-        <input type="text" placeholder="Buscar gifs" />
-        <button>Buscar</button>
+        <input
+          type="text"
+          placeholder="Escribe algo para buscar GIFs..."
+          style={{ borderRadius: 20 }}
+        />
+        <button style={{ borderRadius: 20, backgroundColor: "blue" }}>
+          Buscar
+        </button>
       </div>
 
       {/* Busquedas previas */}
       <div className="previous-searches">
-        <h2>Busquedas previas</h2>
+        <h2>Búsquedas recientes</h2>
         <ul className="previous-searches-list">
           <li>Goku</li>
           <li>Saitana</li>
